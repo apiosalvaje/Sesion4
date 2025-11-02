@@ -5,7 +5,10 @@
     <artifactId>spring-boot-starter-parent</artifactId>
     <version>2.1.9.RELEASE</version>
    </parent>
-    <dependencies>
+  <groupId>miHexagonal</groupId>
+  <artifactId>miHexagonal</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-data-jpa</artifactId>
@@ -25,9 +28,6 @@
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
-  <groupId>miHexagonal</groupId>
-  <artifactId>miHexagonal</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
   <build>
     <sourceDirectory>src</sourceDirectory>
     <plugins>

@@ -7,7 +7,7 @@ import javax.persistence.GeneratedValue;
 import javax.persistence.Entity;
 import javax.persistence.Column;
 
-
+@Entity
 public class BookEntity {
 	
 	/**
